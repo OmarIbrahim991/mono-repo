@@ -1,0 +1,16 @@
+{
+	"name": "@root/dev",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "tsx ./src/index.ts",
+		"build": "tsc",
+		"test": "vitest",
+		"format": "biome format --write .",
+		"lint": "biome lint --write ."
+	},
+	"devDependencies": {
+		"@root/typescript-config": "workspace:*",
+		"@root/biome-config": "workspace:*"
+	}
+}
