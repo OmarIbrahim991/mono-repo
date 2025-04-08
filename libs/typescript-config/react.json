@@ -4,6 +4,7 @@
 	"extends": "./base.json",
 	"compilerOptions": {
 		"jsx": "preserve",
+		"moduleResolution": "bundler",
 		"lib": [
 			"dom",
 			"dom.iterable",

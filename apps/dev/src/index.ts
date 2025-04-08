@@ -1,15 +1,20 @@
-type user = {
+import type { Email, Gender, Nullable } from "@root/typescript-config/types"
+
+type User = {
 	name: string
 	age: number
-	gender: "male" | "female"
-	email: string
+	gender: Gender
+	email: Nullable<Email>
 }
 
-export const user1: user = {
+export const user1: User = {
 	name: "John Doe",
 	age: 30,
 	gender: "male",
 	email: "john@domain.com",
 }
 
-console.info(user1)
+const users: User[] = []
+users.push(user1)
+
+console.info(users)
