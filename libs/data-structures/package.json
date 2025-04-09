@@ -1,0 +1,20 @@
+{
+	"name": "@root/data-structures",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "tsc",
+		"test": "vitest",
+		"format": "biome format --write .",
+		"lint": "biome lint --write ."
+	},
+	"exports": {
+		"./stack": "./src/stack/stack.ts",
+		"./queue": "./src/queue/queue.ts"
+	},
+	"devDependencies": {
+		"@root/typescript-config": "workspace:*",
+		"@root/biome-config": "workspace:*"
+	}
+}

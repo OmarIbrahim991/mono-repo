@@ -26,11 +26,23 @@ importers:
       '@root/biome-config':
         specifier: workspace:*
         version: link:../../libs/biome-config
+      '@root/data-structures':
+        specifier: workspace:*
+        version: link:../../libs/data-structures
       '@root/typescript-config':
         specifier: workspace:*
         version: link:../../libs/typescript-config
 
   libs/biome-config: {}
+
+  libs/data-structures:
+    devDependencies:
+      '@root/biome-config':
+        specifier: workspace:*
+        version: link:../biome-config
+      '@root/typescript-config':
+        specifier: workspace:*
+        version: link:../typescript-config
 
   libs/typescript-config: {}
 

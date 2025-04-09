@@ -1,3 +1,5 @@
+import Queue from "@root/data-structures/queue"
+import Stack from "@root/data-structures/stack"
 import type { Email, Gender, Nullable } from "@root/typescript-config/types"
 
 type User = {
@@ -14,7 +16,24 @@ export const user1: User = {
 	email: "john@domain.com",
 }
 
-const users: User[] = []
-users.push(user1)
+export const user2: User = {
+	name: "Adam Joe",
+	age: 16,
+	gender: "male",
+	email: "adam@domain.com",
+}
 
-console.info(users)
+export const user3: User = {
+	name: "Alice Jackson",
+	age: 25,
+	gender: "female",
+	email: "alice@domain.com",
+}
+
+const usersInStack = new Stack<User>()
+usersInStack.push(user1)
+usersInStack.push(user2)
+usersInStack.push(user3)
+
+const usersInQueue = new Queue<User>([user1, user2, user3])
+usersInQueue.dequeue()
