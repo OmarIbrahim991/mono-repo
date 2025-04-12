@@ -57,3 +57,21 @@ test("Stack size should return correct number of elements", () => {
 	stack.pop()
 	expect(stack.size()).toBe(0)
 })
+
+test("Stack copy should create a deep copy", () => {
+	const stack = new Stack<{ value: number }>()
+	stack.push({ value: 1 })
+	stack.push({ value: 2 })
+
+	const copiedStack = stack.copy()
+	expect(copiedStack.peek()).toEqual({ value: 2 })
+	expect(copiedStack.size()).toBe(2)
+
+	stack.pop()
+	stack.pop()
+
+	expect(copiedStack.size()).toBe(2)
+	expect(copiedStack.peek()).toEqual({ value: 2 })
+	expect(copiedStack.pop()).toEqual({ value: 2 })
+	expect(copiedStack.pop()).toEqual({ value: 1 })
+})

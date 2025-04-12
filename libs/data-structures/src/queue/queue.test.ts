@@ -57,3 +57,21 @@ test("Queue size should return correct number of elements", () => {
 	queue.dequeue()
 	expect(queue.size()).toBe(0)
 })
+
+test("Queue copy should create a deep copy", () => {
+	const queue = new Queue<{ value: number }>()
+	queue.enqueue({ value: 1 })
+	queue.enqueue({ value: 2 })
+
+	const copiedQueue = queue.copy()
+	expect(copiedQueue.peek()).toEqual({ value: 1 })
+	expect(copiedQueue.size()).toBe(2)
+
+	queue.dequeue()
+	queue.dequeue()
+
+	expect(copiedQueue.size()).toBe(2)
+	expect(copiedQueue.peek()).toEqual({ value: 1 })
+	expect(copiedQueue.dequeue()).toEqual({ value: 1 })
+	expect(copiedQueue.dequeue()).toEqual({ value: 2 })
+})

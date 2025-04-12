@@ -16,7 +16,9 @@
 		"./double-linked-list": "./src/double-linked-list/double-linked-list.ts",
 		"./node": "./src/nodes/node.ts",
 		"./node1d1w": "./src/noddes/node1d1w.ts",
-		"./node1d2w": "./src/nodes/node1d2w.ts"
+		"./node1d2w": "./src/nodes/node1d2w.ts",
+		"./node2d1w": "./src/nodes/node2d1w.ts",
+		"./nodend1w": "./src/nodes/nodend1w.ts"
 	},
 	"devDependencies": {
 		"@root/typescript-config": "workspace:*",

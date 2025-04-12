@@ -35,4 +35,8 @@ export default class Queue<T> {
 	size(): number {
 		return this.count
 	}
+
+	copy(): Queue<T> {
+		return new Queue([...this.items])
+	}
 }

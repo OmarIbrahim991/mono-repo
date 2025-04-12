@@ -35,4 +35,8 @@ export default class Stack<T> {
 	size(): number {
 		return this.top + 1
 	}
+
+	copy(): Stack<T> {
+		return new Stack([...this.items])
+	}
 }
