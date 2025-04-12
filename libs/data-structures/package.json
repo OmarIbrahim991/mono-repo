@@ -11,7 +11,12 @@
 	},
 	"exports": {
 		"./stack": "./src/stack/stack.ts",
-		"./queue": "./src/queue/queue.ts"
+		"./queue": "./src/queue/queue.ts",
+		"./linked-list": "./src/linked-list/linked-list.ts",
+		"./double-linked-list": "./src/double-linked-list/double-linked-list.ts",
+		"./node": "./src/nodes/node.ts",
+		"./node1d1w": "./src/noddes/node1d1w.ts",
+		"./node1d2w": "./src/nodes/node1d2w.ts"
 	},
 	"devDependencies": {
 		"@root/typescript-config": "workspace:*",
