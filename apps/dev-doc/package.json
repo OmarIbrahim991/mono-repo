@@ -1,0 +1,9 @@
+{
+	"name": "@root/dev-doc",
+	"private": true,
+	"version": "0.0.0",
+	"scripts": {
+		"doc": ".env\\Scripts\\activate && mkdocs serve",
+		"build": ".env\\Scripts\\activate && mkdocs build --site-dir=build"
+	}
+}

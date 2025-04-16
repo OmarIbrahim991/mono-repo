@@ -4,6 +4,7 @@
 	"version": "0.0.0",
 	"scripts": {
 		"dev": "pnpm -r dev",
+		"doc": "pnpm -r doc",
 		"build": "pnpm -r build",
 		"format": "pnpm -r format",
 		"lint": "pnpm -r lint",

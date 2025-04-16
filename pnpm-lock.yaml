@@ -33,6 +33,8 @@ importers:
         specifier: workspace:*
         version: link:../../libs/typescript-config
 
+  apps/dev-doc: {}
+
   libs/biome-config: {}
 
   libs/data-structures:
