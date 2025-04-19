@@ -1,12 +1,12 @@
 import Queue from "@root/data-structures/queue"
 import Stack from "@root/data-structures/stack"
-import type { Email, Gender, Nullable } from "@root/typescript-config/types"
+import type { EmailAddress, Gender, Nullable } from "@root/typescript-config/types"
 
 type User = {
 	name: string
 	age: number
 	gender: Gender
-	email: Nullable<Email>
+	email: Nullable<EmailAddress>
 }
 
 export const user1: User = {

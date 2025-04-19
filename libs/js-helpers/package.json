@@ -1,0 +1,28 @@
+{
+	"name": "@root/js-helpers",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./types": "./src/types/types.ts",
+		"./array": "./src/array/array.ts",
+		"./object": "./src/object/object.ts",
+		"./string": "./src/string/string.ts",
+		"./number": "./src/number/number.ts",
+		"./date": "./src/date/date.ts",
+		"./validation": "./src/validation/validation.ts",
+		"./debounce": "./src/higher-order/debounce.ts",
+		"./throttle": "./src/higher-order/throttle.ts",
+		"./random": "./src/random/random.ts"
+	},
+	"scripts": {
+		"build": "tsc",
+		"test": "vitest",
+		"format": "biome format --write .",
+		"lint": "biome lint --write ."
+	},
+	"devDependencies": {
+		"@root/typescript-config": "workspace:*",
+		"@root/biome-config": "workspace:*"
+	}
+}
