@@ -1,3 +1,7 @@
+/**
+ * Base node class that stores generic data.
+ * @template T The type of data stored in the node
+ */
 export default class Node<T> {
 	private data: T
 

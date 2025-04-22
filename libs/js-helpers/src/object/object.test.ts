@@ -5,6 +5,7 @@ test("pick - should create object with only specified keys", () => {
 	const obj = { a: 1, b: 2, c: 3, d: 4 }
 	expect(pick(obj, ["a", "c"])).toEqual({ a: 1, c: 3 })
 	expect(pick(obj, [])).toEqual({})
+	// @ts-ignore comment
 	expect(pick(obj, ["a", "nonexistent"])).toEqual({ a: 1 })
 })
 
@@ -12,6 +13,7 @@ test("omit - should create object without specified keys", () => {
 	const obj = { a: 1, b: 2, c: 3, d: 4 }
 	expect(omit(obj, ["a", "c"])).toEqual({ b: 2, d: 4 })
 	expect(omit(obj, [])).toEqual(obj)
+	// @ts-ignore comment
 	expect(omit(obj, ["nonexistent"])).toEqual(obj)
 })
 

@@ -29,6 +29,9 @@ importers:
       '@root/data-structures':
         specifier: workspace:*
         version: link:../../libs/data-structures
+      '@root/js-helpers':
+        specifier: workspace:*
+        version: link:../../libs/js-helpers
       '@root/typescript-config':
         specifier: workspace:*
         version: link:../../libs/typescript-config

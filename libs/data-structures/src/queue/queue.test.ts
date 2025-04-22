@@ -75,3 +75,23 @@ test("Queue copy should create a deep copy", () => {
 	expect(copiedQueue.dequeue()).toEqual({ value: 1 })
 	expect(copiedQueue.dequeue()).toEqual({ value: 2 })
 })
+
+test("Queue getItems should return copy of internal array", () => {
+	const queue = new Queue<number>([1, 2, 3])
+	expect(queue.getItems()).toEqual([1, 2, 3])
+})
+
+test("Queue getItems should return empty array for empty queue", () => {
+	const queue = new Queue<number>()
+	expect(queue.getItems()).toEqual([])
+})
+
+test("Queue getItems should not be affected by subsequent operations", () => {
+	const queue = new Queue<number>()
+	queue.enqueue(1)
+	queue.enqueue(2)
+	const items = queue.getItems()
+	queue.enqueue(3)
+	expect(items).toEqual([1, 2])
+	expect(queue.getItems()).toEqual([1, 2, 3])
+})

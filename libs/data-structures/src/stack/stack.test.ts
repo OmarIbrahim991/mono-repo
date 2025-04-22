@@ -75,3 +75,23 @@ test("Stack copy should create a deep copy", () => {
 	expect(copiedStack.pop()).toEqual({ value: 2 })
 	expect(copiedStack.pop()).toEqual({ value: 1 })
 })
+
+test("Stack getItems should return copy of internal array", () => {
+	const stack = new Stack<number>([1, 2, 3])
+	expect(stack.getItems()).toEqual([1, 2, 3])
+})
+
+test("Stack getItems should return empty array for empty stack", () => {
+	const stack = new Stack<number>()
+	expect(stack.getItems()).toEqual([])
+})
+
+test("Stack getItems should not be affected by subsequent operations", () => {
+	const stack = new Stack<number>()
+	stack.push(1)
+	stack.push(2)
+	const items = stack.getItems()
+	stack.push(3)
+	expect(items).toEqual([1, 2])
+	expect(stack.getItems()).toEqual([1, 2, 3])
+})

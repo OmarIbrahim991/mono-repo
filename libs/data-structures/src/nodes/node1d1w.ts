@@ -1,6 +1,11 @@
 import type { Nullable } from "@root/typescript-config/types"
 import Node from "./node.js"
 
+/**
+ * A node implementation for singly linked structures (1-dimensional, 1-way).
+ * Contains a reference to the next node in the sequence.
+ * @template T The type of data stored in the node
+ */
 export default class Node1D1W<T> extends Node<T> {
 	private next: Nullable<Node1D1W<T>> = null
 
