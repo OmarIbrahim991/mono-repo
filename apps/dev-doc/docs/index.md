@@ -1,4 +1,4 @@
-# Dev. Documnetation
+# Dev. Documentation
 
 ***
 
@@ -19,6 +19,7 @@ A last-in-first-out (LIFO) data structure implementation.
 - `isEmpty()`: Returns true if the stack is empty
 - `size()`: Returns the number of items in the stack
 - `copy()`: Creates a deep copy of the stack
+- `getItems()`: Returns a copy of the internal array storing the stack elements
 
 ***
 
@@ -33,6 +34,7 @@ A first-in-first-out (FIFO) data structure implementation.
 - `isEmpty()`: Returns true if the queue is empty
 - `size()`: Returns the number of items in the queue
 - `copy()`: Creates a deep copy of the queue
+- `getItems()`: Returns a copy of the internal array storing the queue elements
 
 ***
 
@@ -47,9 +49,12 @@ A singly linked list implementation.
 - `find(item: T)`: Returns the node containing the item or null if not found
 - `getSize()`: Returns the number of items in the list
 - `getHead()`: Returns the first node in the list
+- `getTail()`: Returns the last node in the list
 - `toArray()`: Converts the list to an array
+- `toString()`: Returns a string representation of the list
 - `insertAt(index: number, item: T)`: Inserts an item at the specified index
 - `removeNodeAt(index: number)`: Removes the node at the specified index
+- `getNodeAt(index: number)`: Gets the node at the specified index
 - `detectCycle()`: Checks if the list contains a cycle
 - `copy()`: Creates a deep copy of the list
 - `clear()`: Removes all items from the list
@@ -69,9 +74,10 @@ A doubly linked list implementation where nodes have references to both next and
 - `getHead()`: Returns the first node in the list
 - `getTail()`: Returns the last node in the list
 - `toArray()`: Converts the list to an array
-- `toString()`: Returns a string representation of the list
+- `toString()`: Returns a string representation of the list with nodes connected by " <-> "
 - `insertAt(index: number, item: T)`: Inserts an item at the specified index
 - `removeNodeAt(index: number)`: Removes the node at the specified index
+- `getNodeAt(index: number)`: Gets the node at the specified index
 - `searchNode(predicate: (data: T) => boolean)`: Finds a node that satisfies the given predicate
 - `detectCycle()`: Checks if the list contains a cycle
 - `copy()`: Creates a deep copy of the list
@@ -182,6 +188,7 @@ Function wrappers:
 
 - `debounce<T extends Function>(func: T, wait: number)`: Creates debounced function
 - `throttle<T extends Function>(func: T, limit: number)`: Creates throttled function
+- `delayAsync<T>(func: () => T | Promise<T>, delay: number)`: Executes a function after a specified delay and returns a Promise
 
 ***
 

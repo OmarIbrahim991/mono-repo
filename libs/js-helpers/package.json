@@ -13,6 +13,7 @@
 		"./validation": "./src/validation/validation.ts",
 		"./debounce": "./src/higher-order/debounce.ts",
 		"./throttle": "./src/higher-order/throttle.ts",
+		"./delayAsync": "./src/higher-order/delayAsync.ts",
 		"./random": "./src/random/random.ts"
 	},
 	"scripts": {

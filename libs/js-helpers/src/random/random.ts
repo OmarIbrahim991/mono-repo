@@ -57,7 +57,9 @@ export const getRandomString = (length: number): string => {
  * getRandomHexColor() // might return "#FF5733"
  */
 export const getRandomHexColor = (): string => {
-	return `#${Math.floor(Math.random() * 16777215).toString(16)}`
+	return `#${Math.floor(Math.random() * 16777215)
+		.toString(16)
+		.padStart(6, "0")}`
 }
 
 /**
@@ -67,9 +69,9 @@ export const getRandomHexColor = (): string => {
  * getRandomRGBColor() // might return "rgb(255, 87, 51)"
  */
 export const getRandomRGBColor = (): string => {
-	const r = Math.floor(Math.random() * 256)
-	const g = Math.floor(Math.random() * 256)
-	const b = Math.floor(Math.random() * 256)
+	const r = Math.min(255, Math.floor(Math.random() * 256))
+	const g = Math.min(255, Math.floor(Math.random() * 256))
+	const b = Math.min(255, Math.floor(Math.random() * 256))
 	return `rgb(${r}, ${g}, ${b})`
 }
 
@@ -81,10 +83,11 @@ export const getRandomRGBColor = (): string => {
  * getRandomRGBAColor(0.5) // might return "rgba(255, 87, 51, 0.5)"
  */
 export const getRandomRGBAColor = (alpha: number): string => {
-	const r = Math.floor(Math.random() * 256)
-	const g = Math.floor(Math.random() * 256)
-	const b = Math.floor(Math.random() * 256)
-	return `rgba(${r}, ${g}, ${b}, ${alpha})`
+	const r = Math.min(255, Math.floor(Math.random() * 256))
+	const g = Math.min(255, Math.floor(Math.random() * 256))
+	const b = Math.min(255, Math.floor(Math.random() * 256))
+	const clampedAlpha = Math.max(0, Math.min(1, alpha))
+	return `rgba(${r}, ${g}, ${b}, ${clampedAlpha})`
 }
 
 /**
@@ -95,8 +98,8 @@ export const getRandomRGBAColor = (alpha: number): string => {
  */
 export const getRandomHSLColor = (): string => {
 	const h = Math.floor(Math.random() * 360)
-	const s = Math.floor(Math.random() * 100)
-	const l = Math.floor(Math.random() * 100)
+	const s = Math.min(100, Math.floor(Math.random() * 101))
+	const l = Math.min(100, Math.floor(Math.random() * 101))
 	return `hsl(${h}, ${s}%, ${l}%)`
 }
 
@@ -109,9 +112,10 @@ export const getRandomHSLColor = (): string => {
  */
 export const getRandomHSLAColor = (alpha: number): string => {
 	const h = Math.floor(Math.random() * 360)
-	const s = Math.floor(Math.random() * 100)
-	const l = Math.floor(Math.random() * 100)
-	return `hsla(${h}, ${s}%, ${l}%, ${alpha})`
+	const s = Math.min(100, Math.floor(Math.random() * 101))
+	const l = Math.min(100, Math.floor(Math.random() * 101))
+	const clampedAlpha = Math.max(0, Math.min(1, alpha))
+	return `hsla(${h}, ${s}%, ${l}%, ${clampedAlpha})`
 }
 
 /**
