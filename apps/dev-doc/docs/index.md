@@ -1,8 +1,12 @@
 # Dev. Documnetation
 
+***
+
 ## Data Structures Library
 
 This documentation covers the data structures available in the `@root/data-structures` library.
+
+***
 
 ### Stack
 
@@ -16,6 +20,8 @@ A last-in-first-out (LIFO) data structure implementation.
 - `size()`: Returns the number of items in the stack
 - `copy()`: Creates a deep copy of the stack
 
+***
+
 ### Queue
 
 A first-in-first-out (FIFO) data structure implementation.
@@ -27,6 +33,8 @@ A first-in-first-out (FIFO) data structure implementation.
 - `isEmpty()`: Returns true if the queue is empty
 - `size()`: Returns the number of items in the queue
 - `copy()`: Creates a deep copy of the queue
+
+***
 
 ### LinkedList
 
@@ -45,6 +53,8 @@ A singly linked list implementation.
 - `detectCycle()`: Checks if the list contains a cycle
 - `copy()`: Creates a deep copy of the list
 - `clear()`: Removes all items from the list
+
+***
 
 ### DoublyLinkedList
 
@@ -67,11 +77,19 @@ A doubly linked list implementation where nodes have references to both next and
 - `copy()`: Creates a deep copy of the list
 - `clear()`: Removes all items from the list
 
+***
+
 All data structures are generic and can work with any data type T. The implementations include proper error handling for operations like accessing empty structures or invalid indices.
+
+***
+
+***
 
 ## JS Helpers Library
 
 The `@root/js-helpers` library provides a comprehensive set of utility functions for common JavaScript/TypeScript operations.
+
+***
 
 ### Array Helpers
 
@@ -80,6 +98,8 @@ Functions for array manipulation:
 - `chunk<T>(array: T[], size: number)`: Splits array into chunks of specified size
 - `unique<T>(array: T[])`: Returns array with duplicate values removed
 - `groupBy<T>(array: T[], key: keyof T)`: Groups array items by specified key
+
+***
 
 ### String Helpers
 
@@ -90,6 +110,8 @@ String manipulation utilities:
 - `kebabToCamel(str: string)`: Converts kebab-case to camelCase
 - `truncate(str: string, length: number, ending = "...")`: Truncates string to specified length
 
+***
+
 ### Number Helpers
 
 Numeric operation utilities:
@@ -97,6 +119,8 @@ Numeric operation utilities:
 - `round(num: number, decimals = 0)`: Rounds number to specified decimal places
 - `formatNumber(num: number, options?: Intl.NumberFormatOptions)`: Formats number according to locale
 - `clamp(num: number, min: number, max: number)`: Constrains number within bounds
+
+***
 
 ### Date Helpers
 
@@ -106,6 +130,8 @@ Date manipulation utilities:
 - `addDays(date: Date, days: number)`: Adds/subtracts days from date
 - `isDateBetween(date: Date, start: Date, end: Date)`: Checks if date is within range
 
+***
+
 ### Object Helpers
 
 Object manipulation utilities:
@@ -114,6 +140,8 @@ Object manipulation utilities:
 - `omit<T, K extends keyof T>(obj: T, keys: K[])`: Creates object without specified keys
 - `deepClone<T>(obj: T)`: Creates deep copy of object
 
+***
+
 ### Validation Helpers
 
 Data validation utilities:
@@ -121,6 +149,8 @@ Data validation utilities:
 - `isEmail(email: string)`: Validates email address format
 - `canParseUrl(str: string)`: Checks if string is valid URL
 - `isStrongPassword(password: string)`: Validates password strength
+
+***
 
 ### Type Checking Helpers
 
@@ -144,12 +174,16 @@ Type validation utilities:
 - `isBoolean(value: unknown)`: Checks if value is boolean
 - `isEmpty(value: unknown)`: Checks if value is empty
 
+***
+
 ### Higher-Order Functions
 
 Function wrappers:
 
 - `debounce<T extends Function>(func: T, wait: number)`: Creates debounced function
 - `throttle<T extends Function>(func: T, limit: number)`: Creates throttled function
+
+***
 
 ### Random Helpers
 
