@@ -1,0 +1,27 @@
+{
+	"name": "@root/react-hooks",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "vitest",
+		"format": "biome format --write .",
+		"lint": "biome lint --write ."
+	},
+	"exports": {
+		"./useCurrentState": "./src/useCurrentState/useCurrentState.ts",
+		"./usePreviousState": "./src/usePreviousState/usePreviousState.ts",
+		"./usePersistedState": "./src/usePersistedState/usePersistedState.ts",
+		"./useFetch": "./src/useFetch/useFetch.ts"
+	},
+	"devDependencies": {
+		"@root/biome-config": "workspace:*",
+		"@root/typescript-config": "workspace:*",
+		"@testing-library/react": "^16.3.0",
+		"@types/react": "^19.1.2",
+		"jsdom": "^26.1.0"
+	},
+	"dependencies": {
+		"react": "^19.1.0"
+	}
+}
