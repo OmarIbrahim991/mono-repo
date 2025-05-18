@@ -49,6 +49,18 @@ importers:
         specifier: workspace:*
         version: link:../typescript-config
 
+  libs/js-dom:
+    devDependencies:
+      '@root/biome-config':
+        specifier: workspace:*
+        version: link:../biome-config
+      '@root/typescript-config':
+        specifier: workspace:*
+        version: link:../typescript-config
+      jsdom:
+        specifier: ^26.1.0
+        version: 26.1.0
+
   libs/js-helpers:
     devDependencies:
       '@root/biome-config':

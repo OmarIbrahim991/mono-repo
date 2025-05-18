@@ -1,0 +1,19 @@
+{
+	"name": "@root/js-dom",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "vitest",
+		"format": "biome format --write .",
+		"lint": "biome lint --write ."
+	},
+	"exports": {
+		"./global": "./src/global/global.ts"
+	},
+	"devDependencies": {
+		"@root/biome-config": "workspace:*",
+		"@root/typescript-config": "workspace:*",
+		"jsdom": "^26.1.0"
+	}
+}
