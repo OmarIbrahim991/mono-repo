@@ -1,0 +1,9 @@
+{
+	"extends": "@root/typescript-config/react",
+	"compilerOptions": {
+		"jsx": "react-jsx",
+		"types": ["vite/client"]
+	},
+	"include": ["src"],
+	"exclude": ["node_modules", "build", "src/**/*.test.ts", "vitest.config.ts", "vite.config.ts"]
+}

@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+:root {
+	--color-primary: #4a90e2;
+	--color-secondary: #50e3c2;
+	--color-tertiary: #f5a623;
+	--color-background: #f5f7fa;
+	--color-text: #4a4a4a;
+	--color-border: #e0e0e0;
+	--transition-duration: 0.3s;
+}
+
+html {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Lato", Arial, sans-serif;
+	background-color: var(--color-background);
+	color: var(--color-text);
+}
+
+h1,
+h2,
+h3 {
+	margin: 0;
+	padding: 0;
+}
+
+.app {
+	display: flex;
+	height: 100vh;
+}

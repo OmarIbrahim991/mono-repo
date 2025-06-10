@@ -1,0 +1,39 @@
+.header {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 0.5rem 1rem;
+	background-color: var(--color-background);
+	border-bottom: 1px solid var(--color-border);
+	gap: 1em;
+}
+
+.search_container {
+	min-width: 200px;
+	width: 50%;
+}
+
+.search_container input {
+	width: 100%;
+	padding: 0.5rem;
+	border: 1px solid var(--color-border);
+	border-radius: 4px;
+	font-size: 1rem;
+	outline: none;
+}
+
+.nav {
+	display: flex;
+	gap: 1rem;
+}
+
+.nav button {
+	background-color: var(--color-primary);
+	color: white;
+	border: none;
+	padding: 0.5rem 1rem;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 1rem;
+	transition: background-color 0.3s ease;
+}
