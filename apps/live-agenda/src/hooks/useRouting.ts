@@ -1,11 +1,13 @@
-import { use } from "react"
+import { useContext, useCallback, useMemo } from "react"
 import Stack from "@root/data-structures/stack"
 import RouterContext from "../components/router/routerContext"
+import { getRouteById } from "../routes"
 
 const useRouting = () => {
-	const { routeID, backHistory, forwardHistory, setRouteID, setBackHistory, setForwardHistory } = use(RouterContext)
+	const { routeID, backHistory, forwardHistory, setRouteID, setBackHistory, setForwardHistory } = useContext(RouterContext)
+	const currentRoute = useMemo(() => getRouteById(routeID), [routeID])
 
-	const back = () => {
+	const back = useCallback(() => {
 		const backHistoryCopy = backHistory.copy()
 		const forwardHistoryCopy = forwardHistory.copy()
 		if (!backHistoryCopy.isEmpty()) {
@@ -15,9 +17,9 @@ const useRouting = () => {
 			setBackHistory(backHistoryCopy)
 			setForwardHistory(forwardHistoryCopy)
 		}
-	}
+	}, [setRouteID, setBackHistory, setForwardHistory, routeID, backHistory, forwardHistory])
 
-	const forward = () => {
+	const forward = useCallback(() => {
 		const backHistoryCopy = backHistory.copy()
 		const forwardHistoryCopy = forwardHistory.copy()
 		if (!forwardHistoryCopy.isEmpty()) {
@@ -27,18 +29,25 @@ const useRouting = () => {
 			setBackHistory(backHistoryCopy)
 			setForwardHistory(forwardHistoryCopy)
 		}
-	}
+	}, [setRouteID, setBackHistory, setForwardHistory, routeID, backHistory, forwardHistory])
 
-	const handleRouteChange = (newRouteID: number) => {
-		const backHistoryCopy = backHistory.copy()
-		backHistoryCopy.push(routeID)
-		setRouteID(newRouteID)
-		setBackHistory(backHistoryCopy)
-		setForwardHistory(new Stack<number>())
-	}
+	const handleRouteChange = useCallback(
+		(newRouteID: number) => {
+			if (!newRouteID || newRouteID === routeID) {
+				return
+			}
+			const backHistoryCopy = backHistory.copy()
+			backHistoryCopy.push(routeID)
+			setRouteID(newRouteID)
+			setBackHistory(backHistoryCopy)
+			setForwardHistory(new Stack<number>())
+		},
+		[setRouteID, setBackHistory, setForwardHistory, routeID, backHistory],
+	)
 
 	return {
 		routeID,
+		currentRoute,
 		backHistory,
 		forwardHistory,
 		back,

@@ -11,17 +11,16 @@ const Router = ({ children }: RouterPropsType) => {
 	const [backHistory, setBackHistory] = useState<Stack<number>>(new Stack<number>())
 	const [forwardHistory, setForwardHistory] = useState<Stack<number>>(new Stack<number>())
 
-	const contextValue = useMemo(
-		() => ({
+	const contextValue = useMemo(() => {
+		return {
 			routeID,
 			setRouteID,
 			backHistory,
 			setBackHistory,
 			forwardHistory,
 			setForwardHistory,
-		}),
-		[routeID, backHistory, forwardHistory],
-	)
+		}
+	}, [routeID, backHistory, forwardHistory])
 
 	return <RouterContext.Provider value={contextValue}>{children}</RouterContext.Provider>
 }

@@ -3,11 +3,12 @@ import routes from "../../routes"
 import styles from "./nav.module.css"
 
 const Nav = () => {
-	const { back, forward, handleRouteChange, routeID, backHistory, forwardHistory } = useRouting()
+	const { back, forward, handleRouteChange, currentRoute, backHistory, forwardHistory } = useRouting()
 
 	return (
 		<aside className={styles.nav_container}>
 			<nav className={styles.nav}>
+				<h4 className={styles.title}>{currentRoute.name}</h4>
 				<button type="button" title="Back" onClick={back} disabled={backHistory?.isEmpty()}>
 					&#129032;
 				</button>
@@ -18,11 +19,7 @@ const Nav = () => {
 			<ul className={styles.list_items}>
 				{routes.map((item) => (
 					<li key={item.id} className={styles.list_item}>
-						<button
-							type="button"
-							className={routeID === item.id ? styles.selected_item : styles.item}
-							onClick={() => handleRouteChange(item.id)}
-						>
+						<button type="button" className={currentRoute.id === item.id ? styles.selected_item : styles.item} onClick={() => handleRouteChange(item.id)}>
 							{item.name}
 						</button>
 					</li>

@@ -1,3 +1,6 @@
 {
-	"extends": ["@root/biome-config/base"]
+	"extends": ["@root/biome-config/base"],
+	"formatter": {
+		"lineWidth": 200
+	}
 }

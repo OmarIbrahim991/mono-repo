@@ -22,8 +22,13 @@ const routes: Route[] = [
 	},
 ]
 
-export const getRouteById = (id: number): Route | undefined => {
-	return routes.find((route) => route.id === id)
+const notFoundRoute: Route = {
+	id: 404,
+	name: "Not Found",
+}
+
+export const getRouteById = (id: number): Route => {
+	return routes.find((route) => route.id === id) || notFoundRoute
 }
 
 export default routes

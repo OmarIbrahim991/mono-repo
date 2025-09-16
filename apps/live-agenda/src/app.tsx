@@ -1,5 +1,6 @@
 import Router from "./components/router/Router"
 import Nav from "./components/nav/Nav"
+import Page from "./components/page/Page"
 import "./index.css"
 
 const App = () => {
@@ -7,6 +8,7 @@ const App = () => {
 		<main className="app">
 			<Router>
 				<Nav />
+				<Page />
 			</Router>
 		</main>
 	)
