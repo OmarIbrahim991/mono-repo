@@ -40,6 +40,9 @@ importers:
 
   apps/live-agenda:
     dependencies:
+      '@root/react-hooks':
+        specifier: workspace:*
+        version: link:../../libs/react-hooks
       react:
         specifier: ^19.1.0
         version: 19.1.0
@@ -103,6 +106,9 @@ importers:
 
   libs/react-hooks:
     dependencies:
+      '@root/data-structures':
+        specifier: workspace:*
+        version: link:../data-structures
       react:
         specifier: ^19.1.0
         version: 19.1.0

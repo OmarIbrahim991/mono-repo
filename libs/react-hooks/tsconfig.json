@@ -3,6 +3,7 @@
 	"compilerOptions": {
 		"moduleResolution": "nodenext",
 		"module": "nodenext",
+		"jsx": "react-jsx",
 		"sourceMap": true,
 		"rootDir": "src",
 		"outDir": "build"

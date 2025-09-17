@@ -1,4 +1,4 @@
-import Router from "./components/router/Router"
+import Router from "@root/react-hooks/useRouting"
 import Nav from "./components/nav/Nav"
 import Page from "./components/page/Page"
 import "./index.css"

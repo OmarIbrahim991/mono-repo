@@ -1,9 +1,9 @@
-import useRouting from "../../hooks/useRouting"
+import { useRouting } from "@root/react-hooks/useRouting"
 import routes from "../../routes"
 import styles from "./nav.module.css"
 
 const Nav = () => {
-	const { back, forward, handleRouteChange, currentRoute, backHistory, forwardHistory } = useRouting()
+	const { back, forward, handleRouteChange, currentRoute, backHistory, forwardHistory } = useRouting(routes)
 
 	return (
 		<aside className={styles.nav_container}>

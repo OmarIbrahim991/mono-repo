@@ -9,6 +9,7 @@
 		"lint": "biome lint --write ."
 	},
 	"exports": {
+		"./useRouting": "./src/useRouting/index.ts",
 		"./useCurrentState": "./src/useCurrentState/useCurrentState.ts",
 		"./usePreviousState": "./src/usePreviousState/usePreviousState.ts",
 		"./usePersistedState": "./src/usePersistedState/usePersistedState.ts",
@@ -22,6 +23,7 @@
 		"jsdom": "^26.1.0"
 	},
 	"dependencies": {
-		"react": "^19.1.0"
+		"react": "^19.1.0",
+		"@root/data-structures": "workspace:*"
 	}
 }

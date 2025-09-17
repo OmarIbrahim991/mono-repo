@@ -1,11 +1,25 @@
 import { useContext, useCallback, useMemo } from "react"
 import Stack from "@root/data-structures/stack"
-import RouterContext from "../components/router/routerContext"
-import { getRouteById } from "../routes"
+import RouterContext from "./routerContext.js"
 
-const useRouting = () => {
-	const { routeID, backHistory, forwardHistory, setRouteID, setBackHistory, setForwardHistory } = useContext(RouterContext)
-	const currentRoute = useMemo(() => getRouteById(routeID), [routeID])
+export type Route = {
+	id: number
+	name: string
+}
+
+export const notFoundRoute: Route = {
+	id: 404,
+	name: "Not Found",
+}
+
+export const getRouteById = (routes: Route[], id: number): Route => {
+	return routes.find((route) => route.id === id) || notFoundRoute
+}
+
+const useRouting = (routes: Route[]) => {
+	const { routeID, backHistory, forwardHistory, setRouteID, setBackHistory, setForwardHistory } =
+		useContext(RouterContext)
+	const currentRoute = useMemo(() => getRouteById(routes, routeID), [routes, routeID])
 
 	const back = useCallback(() => {
 		const backHistoryCopy = backHistory.copy()

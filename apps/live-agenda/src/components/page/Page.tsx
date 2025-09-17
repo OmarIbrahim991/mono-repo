@@ -1,9 +1,10 @@
 import { Suspense, lazy, useMemo } from "react"
-import useRouting from "../../hooks/useRouting"
+import { useRouting } from "@root/react-hooks/useRouting"
 import NotFound from "../../pages/NotFound"
+import routes from "../../routes"
 
 const Page = () => {
-	const { currentRoute } = useRouting()
+	const { currentRoute } = useRouting(routes)
 	const PageComponent = useMemo(() => {
 		return lazy(async () => {
 			try {

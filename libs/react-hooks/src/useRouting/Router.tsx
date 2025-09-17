@@ -1,6 +1,6 @@
 import { useState, useMemo } from "react"
 import Stack from "@root/data-structures/stack"
-import RouterContext from "./routerContext"
+import RouterContext from "./routerContext.js"
 
 export type RouterPropsType = {
 	children: React.ReactNode
